@@ -1,0 +1,110 @@
+.netbox-sidebar-enabled #sidebar-menu {
+  --menu-text: #f5f8fc;
+  --menu-surface: #182e43;
+  --menu-border: #536f87;
+  --menu-accent: #8fffe9;
+  --menu-highlight: #294963;
+}
+
+.netbox-sidebar-enabled[data-bs-theme="light"] #sidebar-menu {
+  --menu-text: #17243a;
+  --menu-surface: #f4f7fb;
+  --menu-border: #c0ccda;
+  --menu-accent: #00675e;
+  --menu-highlight: #d1ece8;
+}
+
+.netbox-sidebar-enabled #sidebar-menu .nav-item.dropdown > .nav-link {
+  color: var(--menu-text);
+  background: var(--menu-surface);
+  border: 1px solid var(--menu-border);
+  border-radius: 5px;
+  font-weight: 700;
+  margin-block: 2px;
+}
+
+.netbox-sidebar-enabled #sidebar-menu .nav-link-icon {
+  color: inherit;
+  opacity: 1;
+}
+
+.netbox-sidebar-enabled #sidebar-menu .dropdown-menu-column > .text-uppercase {
+  color: var(--menu-accent) !important;
+  letter-spacing: 0.05em;
+}
+
+.netbox-sidebar-enabled #sidebar-menu .dropdown-item > a.flex-fill {
+  color: var(--menu-text);
+}
+
+.netbox-sidebar-enabled #sidebar-menu .nav-item.dropdown > .nav-link:hover,
+.netbox-sidebar-enabled #sidebar-menu .nav-item.dropdown:has(> .dropdown-menu.show) > .nav-link,
+.netbox-sidebar-enabled #sidebar-menu .dropdown-item:has(> a.flex-fill:is(:hover, :focus-visible, [aria-current="page"])) {
+  background: var(--menu-highlight);
+}
+
+.netbox-sidebar-enabled #sidebar-menu .nav-item.dropdown {
+  border-inline-start: 3px solid transparent;
+}
+
+/* NetBox's marker follows the current page. Use the open panel for ours. */
+.netbox-sidebar-enabled #sidebar-menu .nav-item.dropdown.active::after {
+  border-color: transparent !important;
+}
+
+.netbox-sidebar-enabled #sidebar-menu .nav-item.dropdown:has(> .dropdown-menu.show) {
+  border-inline-start-color: var(--menu-accent);
+}
+
+.netbox-sidebar-enabled #sidebar-menu :is(.nav-link, .dropdown-item a):focus-visible {
+  outline: 2px solid var(--menu-accent);
+  outline-offset: -2px;
+}
+
+.netbox-sidebar-enabled #netbox-sidebar-search {
+  display: block;
+  padding: 8px 12px 4px;
+}
+
+.netbox-sidebar-enabled #netbox-sidebar-search input {
+  width: 100%;
+  color: var(--menu-text);
+  background: var(--menu-surface);
+  border: 1px solid var(--menu-border);
+}
+
+.netbox-sidebar-enabled #netbox-sidebar-search input::placeholder {
+  color: var(--menu-text);
+  opacity: 0.8;
+}
+
+.netbox-sidebar-enabled #netbox-sidebar-results {
+  max-height: min(320px, 40vh);
+  overflow-y: auto;
+  padding: 4px 0;
+}
+
+.netbox-sidebar-enabled #netbox-sidebar-search :is(a, button, output) {
+  display: block;
+  width: 100%;
+  padding: 6px 8px;
+  text-align: start;
+  color: var(--menu-text);
+  background: var(--menu-surface);
+  border: 0;
+  text-decoration: none;
+}
+
+.netbox-sidebar-enabled #netbox-sidebar-search :is(a, button):is(:hover, :focus-visible) {
+  background: var(--menu-highlight);
+}
+
+.netbox-sidebar-enabled #netbox-sidebar-search small {
+  display: block;
+  color: var(--menu-accent);
+}
+
+.netbox-sidebar-enabled #netbox-sidebar-search :focus-visible {
+  outline: 2px solid var(--menu-accent);
+  outline-offset: -2px;
+}

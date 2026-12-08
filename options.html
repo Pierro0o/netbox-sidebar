@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>NetBox Cloud Sidebar Settings</title>
+  <script src="settings.js" defer></script>
+  <script src="options.js" defer></script>
+</head>
+<body>
+  <h1>NetBox Cloud Sidebar</h1>
+  <form>
+    <label for="hostname">NetBox Cloud hostname</label>
+    <input id="hostname" type="text" spellcheck="false" required size="36" aria-describedby="hint">
+    <button type="submit">Save</button>
+    <p id="hint">Use *.netboxapp.com for all NetBox Cloud instances, or enter one hostname such as example.cloud.netboxapp.com.</p>
+    <p role="status" id="status"></p>
+  </form>
+</body>
+</html>

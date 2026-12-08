@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "NetBox Cloud Sidebar",
+  "version": "1.1.0",
+  "description": "Search NetBox navigation and make the sidebar easier to read.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.netboxapp.com/*"
+      ],
+      "css": [
+        "sidebar.css"
+      ],
+      "js": [
+        "settings.js",
+        "sidebar.js"
+      ]
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "options_page": "options.html"
+}
